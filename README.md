@@ -1,7 +1,10 @@
 # myshell
  
 My own desktop shell, written in Quickshell (QML) on Hyprland, on Fedora 45. It recolors itself from the wallpaper. Mostly here for archival purposes.
- 
+
+
+ <img width="1920" height="1080" alt="20261227_13h30m33s_grim" src="https://github.com/user-attachments/assets/8723d59f-d6dd-4e64-9057-dcc4d67253bc" />
+
 ## Features
  
 - Bar: workspaces, date and clock with calendar, weather, media controls, volume
