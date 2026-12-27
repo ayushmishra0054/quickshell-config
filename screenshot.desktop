@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Screenshot
+Icon=camera-photo
+Exec=sh -c 'sleep 0.3; grim -g "$(slurp)" - | wl-copy'
