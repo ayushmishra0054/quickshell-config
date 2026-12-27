@@ -1,0 +1,7 @@
+[Unit]
+Description=Quickshell desktop shell
+
+[Service]
+ExecStart=/usr/bin/qs -c myshell
+Restart=on-failure
+RestartSec=2
