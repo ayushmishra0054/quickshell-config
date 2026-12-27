@@ -1,6 +1,6 @@
 # myshell
  
-My own desktop shell, written in Quickshell (QML) on Hyprland, on Fedora 45. It recolors itself from the wallpaper.
+My own desktop shell, written in Quickshell (QML) on Hyprland, on Fedora 45. It recolors itself from the wallpaper. Mostly here for archival purposes.
  
 ## Features
  
@@ -61,7 +61,27 @@ Log in to the Hyprland session, then set a first wallpaper to generate the color
  
 - `/home/overlord` paths in `hyprlock.conf` and `hyprpaper.conf`
 - `lat` and `lon` in `myshell/Weather.qml`
+
+## Local files
+
+Custom scripts and files in this repo are placed like so: 
+
+- `kitty.conf` goes in `~/.config/kitty/`
+- `screenshot.desktop` goes in `~/.local/share/applications/screenshot.desktop`
+- The files in `myshell` folder go in `~/.config/quickshell/myshell`
+- The files in `hypr` folder go in `~/.config/hypr`
+- `quickshell.service` goes in `~/.config/systemd/user`
+- The following files go in `~/.local/bin`:
+    * `palette.py`
+    * `set-wallpaper.sh`
+    * `pick-wallpaper.sh`
+    * `set-wallpaper-random.sh`
  
+Afterwards, to make the scripts runnable, run
+```sh
+chmod +x ~/.local/bin/{palette.py,*.sh}
+```
+
 ## Keys
  
 | Keys | Action |
@@ -88,3 +108,4 @@ hyprctl configerrors                 # Hyprland config errors
 - Bar on every monitor
 - Themed polkit prompt
 - SDDM with the blurred wallpaper
+- Write an install script
