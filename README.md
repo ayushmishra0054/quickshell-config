@@ -87,7 +87,8 @@ chmod +x ~/.local/bin/{palette.py,*.sh}
 | Keys | Action |
 | --- | --- |
 | Super+R, Super+Space | App drawer |
-| Super+W | Pick a wallpaper |
+| Super+W | Close window |
+|Super + Ctrl + W | Change wallpaper |
 | Super+Shift+W | Random wallpaper |
 | Super+L | Lock |
  
